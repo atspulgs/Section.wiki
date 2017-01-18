@@ -3,6 +3,7 @@ You have the following options that you can change for the script itself.
 
 ### Constructors
 The construction of the Object can be achieved in a couple of ways.
+
 1. Default construction: `new Section()`
 2. Manual formatting construction: `new Section(true);`
 
