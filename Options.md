@@ -20,7 +20,7 @@ If this is false, the page will have all its sections in an expanded view rather
 This variable determines if the hover animation should be applied. By default I have added a simple one, but you may want to disable it if you wish to use styles for it. Or you may want to apply other javascript based hover animation.
 * section.animate = true
 
-This enables the animation of expansion and collapse. You can disable this for performance, preference or in favor for CSS based animation. Other javascript animations would be possible too, but, you should then start the formatting process manually by disabling its auto call. Disable auto call: `var section = new Section(false);`. Call the formatting process: `section.generate();`. _Note that some of these features are planned for now._
+This enables the animation of expansion and collapse. You can disable this for performance, preference or in favor for CSS based animation. Other javascript animations would be possible too, but, you should then start the formatting process manually by disabling its auto call. Disable auto call: `var section = new Section(false);`. Call the formatting process: `section.generate();`. _Note that DOM has to be loaded before this can do anything. I recommend allowing the class to do its thing automatically and use update() method to add new changes or run generate() when you know you have DOM in a state you want._
 * section.animation_timer_delay = 10
 
 This specifies how often an animation frame will be called. It is defaulted to 10ms and I would not really lower the number much. Use with caution and to your own peril. I recommend using a setter if there is a desire to adjust this number.
