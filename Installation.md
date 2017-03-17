@@ -4,7 +4,7 @@
 3. Instantiate the Section object "new Section();".
 4. Add "_section" to your div class attribute. Note that this is the div that's going to be sectioned.
 
-_Ideally you want to have the following formatting to begin with._
+_Ideally you want to have the following formatting, to begin with._
 
     <div class="_section">
       <div class="_section_title">Section Title</div>
