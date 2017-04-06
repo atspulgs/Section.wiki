@@ -7,7 +7,7 @@ The construction of the Object can be achieved in a couple of ways.
 1. Default construction: `new Section()`
 2. Manual formatting construction: `new Section(null,false);`
 3. Custom profile constructor: `new Section("profileName");`
-4. Custom profile constructor with manual formatting: `new Sextion("profileName",false)`
+4. Custom profile constructor with manual formatting: `new Section("profileName",false)`
 
 ### Properties
 Although I do not recommend doing this, you have the access to objects parameters directly as I did not take the effort to hide them. I don't believe its necessary to do so for properties. Here they are:
